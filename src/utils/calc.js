@@ -21,3 +21,7 @@ exports.substract = (num1, num2)=>{
 exports.modulo = (num1, num2)=>{
   return num1%num2;
 };
+
+exports.sumPercent = (first, second) => {
+  return first + first*second/100
+}
